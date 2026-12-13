@@ -1,0 +1,156 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #09090f, #171329, #09090f);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Calculator Box */
+.calculator {
+    width: 100%;
+    max-width: 370px;
+    padding: 25px;
+    background: rgba(25, 24, 40, 0.95);
+    border: 1px solid rgba(160, 120, 255, 0.2);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5),
+                0 0 35px rgba(139, 92, 246, 0.12);
+}
+
+/* Header */
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.calculator-header h2 {
+    color: white;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.calculator-header span {
+    color: #a78bfa;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* Display */
+.display {
+    background: #11101c;
+    border-radius: 16px;
+    padding: 20px;
+    min-height: 115px;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+#previous {
+    color: #89849e;
+    font-size: 14px;
+    min-height: 22px;
+}
+
+#current {
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Button Layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* All Buttons */
+button {
+    border: none;
+    outline: none;
+    height: 62px;
+    border-radius: 15px;
+    background: #272539;
+    color: white;
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Hover Effect */
+button:hover {
+    background: #393451;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+/* Special Buttons */
+.special {
+    background: #3b294c;
+    color: #d8b4fe;
+}
+
+/* Operator Buttons */
+.operator {
+    background: #30274b;
+    color: #c4a7ff;
+    font-size: 23px;
+}
+
+/* Equal Button */
+.equal {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+    color: white;
+    font-size: 25px;
+    box-shadow: 0 5px 18px rgba(139, 92, 246, 0.3);
+}
+
+.equal:hover {
+    background: linear-gradient(135deg, #a78bfa, #7c3aed);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #77718f;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+    }
+}
