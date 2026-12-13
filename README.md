@@ -6,6 +6,8 @@ A modern, responsive calculator built using HTML, CSS and JavaScript, featuring 
 
 [Click here to use the Modern Calculator](https://gorairik532.github.io/modern-calculator/)
 
+![Modern Calculator Preview](calculator-preview.png)
+
 ## ✨ Features
 
 - Modern dark purple user interface
@@ -20,10 +22,10 @@ A modern, responsive calculator built using HTML, CSS and JavaScript, featuring 
 
 ## 🛠️ Technologies Used
 
-- HTML5
+- HTML
 - CSS3
 - JavaScript
-
+---
 ## 📂 Project Structure
 
 ```text
